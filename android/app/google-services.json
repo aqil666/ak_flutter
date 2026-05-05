@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "196383819722",
+    "firebase_url": "https://mobileappass3-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "mobileappass3",
+    "storage_bucket": "mobileappass3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:196383819722:android:7dbdcfffb364abf588b133",
+        "android_client_info": {
+          "package_name": "com.example.mobileappassessment3_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmUM26MLHNIOjJxs9A2JErg1bwXc7po-Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:196383819722:android:7a551d8c039479f488b133",
+        "android_client_info": {
+          "package_name": "com.example.mobileappassessment3_4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmUM26MLHNIOjJxs9A2JErg1bwXc7po-Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:196383819722:android:df6eb7e4c0dfea3788b133",
+        "android_client_info": {
+          "package_name": "com.example.mobileappassessment3_5"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmUM26MLHNIOjJxs9A2JErg1bwXc7po-Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
